@@ -26,9 +26,9 @@ bpy.context.scene.cycles.device = "GPU"
 # ARGS
 # ============================================================
 parser = argparse.ArgumentParser()
-parser.add_argument("--model", default=r"C:\Users\DLR-MI\Desktop\Elisha\Boat\Coast_Guard.glb", help="Path to boat model")
-parser.add_argument("--out-root", '-o', default=r"C:\Users\DLR-MI\Desktop\BlenderProc\Low_Cont\200", help="Output directory")
-parser.add_argument('--hdri', default=r"C:\Users\DLR-MI\Desktop\BlenderProc\background\kloofendal_48d_partly_cloudy_puresky_1k.exr", help='hdri file')
+parser.add_argument("--model", default=r"...\Coast_Guard.glb", help="Path to boat model")
+parser.add_argument("--out-root", '-o', default=r"...\200", help="Output directory")
+parser.add_argument('--hdri', default=r"....\background\kloofendal_48d_partly_cloudy_puresky_1k.exr", help='hdri file')
 args, _ = parser.parse_known_args(sys.argv[1:])
 
 
